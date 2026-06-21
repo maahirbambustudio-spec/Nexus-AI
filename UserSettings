@@ -1,0 +1,32 @@
+{
+  "name": "UserSettings",
+  "type": "object",
+  "properties": {
+    "theme": {
+      "type": "string",
+      "enum": [
+        "light",
+        "dark",
+        "system"
+      ],
+      "default": "system"
+    },
+    "language": {
+      "type": "string",
+      "default": "en"
+    },
+    "plan": {
+      "type": "string",
+      "enum": [
+        "free",
+        "pro"
+      ],
+      "default": "free"
+    },
+    "messages_used": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": []
+}
